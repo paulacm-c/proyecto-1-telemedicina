@@ -1,0 +1,27 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*~
+
+# Archivos de Office
+*.doc
+*.docx
+*.xls
+*.xlsx
+
+# Archivos grandes (opcional)
+*.zip
+*.rar
+*.tar.gz
+
+# Logs
+*.log
+
+# Imágenes grandes (opcional - descomenta si es necesario)
+# *.jpg
+# *.png
+# *.gif
