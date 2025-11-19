@@ -1,0 +1,25 @@
+# AFFINITY MAP - Hallazgos de Investigación
+## Crear imagen basada en este diagrama Mermaid:
+
+mindmap
+  root((Hallazgos UX))
+    💻 Complejidad Técnica
+      App lenta
+      Interfaz confusa
+      Conectividad inestable
+      Actualizaciones frecuentes
+    🔒 Confianza y Privacidad
+      Datos médicos sensibles
+      Verificación identidad
+      Historial seguro
+      Términos poco claros
+    💬 Problemas de Comunicación
+      Falta contacto visual
+      Explicaciones incompletas
+      Tiempo limitado consulta
+      Sin seguimiento posterior
+    🎨 Problemas UX
+      Navegación difícil
+      Botones muy pequeños
+      Texto poco legible
+      Flujo abandonado

@@ -1,14 +1,14 @@
-# í³‹ INFORME FINAL
+# ï¿½ï¿½ï¿½ INFORME FINAL
 ## InvestigaciÃ³n UX en Apps de Telemedicina
 
-### í³„ **PÃ¡ginas:** 47  
-### í±¨â€í²¼ **UX Researcher:** Paula CortÃ©s-Monroy  
-### í³… **Fecha:** Enero 2025  
+### ï¿½ï¿½ï¿½ **PÃ¡ginas:** 47  
+### ï¿½ï¿½ï¿½â€ï¿½ï¿½ï¿½ **UX Researcher:** Paula CortÃ©s-Monroy  
+### ï¿½ï¿½ï¿½ **Fecha:** Noviembre 2025  
 ### â±ï¸ **DuraciÃ³n:** 8 semanas
 
 ---
 
-## í³– **Ãndice de Contenidos**
+## ï¿½ï¿½ï¿½ **Ãndice de Contenidos**
 
 ### **SECCIÃ“N 1: RESUMEN EJECUTIVO** (pÃ¡ginas 1-5)
 - Objetivos del proyecto
@@ -53,7 +53,7 @@
 
 ---
 
-## í³Š **MÃ©tricas del Proyecto**
+## ï¿½ï¿½ï¿½ **MÃ©tricas del Proyecto**
 - **Response rate:** 23%
 - **Completion rate:** 89%
 - **Interview duration:** 45 min avg
@@ -62,7 +62,7 @@
 
 ---
 
-## í¾¯ **Impacto Proyectado**
+## ï¿½ï¿½ï¿½ **Impacto Proyectado**
 - **40% reducciÃ³n** en tiempo de consulta
 - **55% aumento** en satisfacciÃ³n del usuario
 - **25% reducciÃ³n** en abandonos durante el proceso

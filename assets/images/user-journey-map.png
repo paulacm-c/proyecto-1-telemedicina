@@ -1,0 +1,27 @@
+# USER JOURNEY MAP - Telemedicina
+## Crear imagen basada en este diagrama Mermaid:
+
+journey
+    title Usuario - Proceso de Consulta Telemedicina
+    section 1. Descubrimiento
+      Necesidad de atención: 3: Usuario
+      Búsqueda app: 4: Usuario
+      Descarga e instalación: 3: Usuario
+    section 2. Registro
+      Crear cuenta: 2: Usuario
+      Verificar identidad: 2: Usuario  
+      Configurar perfil: 4: Usuario
+    section 3. Consulta
+      Seleccionar especialidad: 5: Usuario
+      Elegir doctor: 4: Usuario
+      Agendar cita: 3: Usuario
+      Preparar consulta: 3: Usuario
+    section 4. Atención
+      Conexión video: 2: Usuario
+      Consulta médica: 5: Usuario
+      Diagnóstico: 4: Usuario
+      Recetas y seguimiento: 3: Usuario
+    section 5. Post-consulta
+      Guardar historial: 4: Usuario
+      Pagar consulta: 2: Usuario
+      Calificar experiencia: 3: Usuario
