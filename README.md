@@ -93,8 +93,7 @@ Este case study documenta el proceso completo de investigación UX para optimiza
 📧 **Contacto:** [ps.paulacortesmonroy@gmail.com](mailto:ps.paulacortesmonroy@gmail.com)  
 🔗 **LinkedIn:** [Paula Cortés-Monroy](https://www.linkedin.com/in/paula-cort%C3%A9s-monroy-5b9727251/)  
 💼 **Portfolio:** [Paula Cortés-Monroy Portfolio](https://www.notion.so/Paula-Cort-s-Monroy-UX-Researcher-Portfolio-2af1d3fed444802a9b03c4da9087fa89?source=copy_link)  
-🐙 **GitHub:** [https://github.com/paulacm-c](https://github.com/paulacm-c)
-
+🐙 **GitHub:** [https://github.com/paulacm-c](https://github.com/paulacm-c/proyecto-1-telemedicina.git)
 ---
 
 **��� Fecha del Proyecto:** Noviembre 2025  
