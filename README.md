@@ -1,17 +1,15 @@
-# í³± UX Research Case Study: OptimizaciÃ³n de Plataforma de Telemedicina
+# ï¿½ï¿½ï¿½ UX Research Case Study: OptimizaciÃ³n de Plataforma de Telemedicina
 
-## í¾¯ Resumen Ejecutivo
+## ï¿½ï¿½ï¿½ Resumen Ejecutivo
 
 Este case study documenta el proceso completo de investigaciÃ³n UX para optimizar la experiencia de usuario en plataformas de telemedicina, identificando pain points crÃ­ticos y proponiendo soluciones basadas en evidencia.
 
-## í´ Contexto del Proyecto
+## ï¿½ï¿½ï¿½ Contexto del Proyecto
 
 **Cliente:** Plataforma de Telemedicina Digital  
-**DuraciÃ³n:** 8 semanas  
-**Equipo:** 1 UX Researcher, 2 Product Managers, 3 Desarrolladores  
-**MetodologÃ­a:** Design Thinking + User Research  
+**UX Researcher:** Paula CortÃ©s-Monroy
 
-## í³Š Objetivos de InvestigaciÃ³n
+## ï¿½ï¿½ï¿½ Objetivos de InvestigaciÃ³n
 
 ### Objetivos Principales
 - Identificar barreras en la experiencia de consulta virtual
@@ -23,7 +21,7 @@ Este case study documenta el proceso completo de investigaciÃ³n UX para optimiza
 - Aumento del 25% en tasa de completaciÃ³n de consultas
 - Mejora del 40% en satisfacciÃ³n del usuario (NPS)
 
-## í» ï¸ MetodologÃ­a Aplicada
+## ï¿½ï¿½ï¿½ï¸ MetodologÃ­a Aplicada
 
 ### Fase 1: Research Planning (Semana 1-2)
 - **Desk Research:** AnÃ¡lisis de 5 plataformas competidoras
@@ -40,19 +38,19 @@ Este case study documenta el proceso completo de investigaciÃ³n UX para optimiza
 - **User Journey Mapping:** Mapeo completo de la experiencia
 - **Persona Development:** 3 arquetipos de usuario validados
 
-## í¾¨ Entregables Principales
+## ï¿½ï¿½ï¿½ Entregables Principales
 
 ### DocumentaciÃ³n Completa
-- [í³‹ Informe Final Completo](entregables/informe-final.pdf) - 47 pÃ¡ginas
-- [í¾¯ Affinity Map](entregables/affinity-map.jpg) - SÃ­ntesis visual de insights
-- [í·ºï¸ User Journey Map](assets/images/user-journey-map.png) - Mapa de experiencia
-- [í±¥ User Personas](research-process/user-personas.md) - 3 arquetipos validados
-- [í³Š PresentaciÃ³n Stakeholders](entregables/presentacion.pdf) - 25 slides
+- [ï¿½ï¿½ï¿½ Informe Final Completo](entregables/informe-final.pdf) - 47 pÃ¡ginas
+- [ï¿½ï¿½ï¿½ Affinity Map](entregables/affinity-map.jpg) - SÃ­ntesis visual de insights
+- [ï¿½ï¿½ï¿½ï¸ User Journey Map](assets/images/user-journey-map.png) - Mapa de experiencia
+- [ï¿½ï¿½ï¿½ User Personas](research-process/user-personas.md) - 3 arquetipos validados
+- [ï¿½ï¿½ï¿½ PresentaciÃ³n Stakeholders](entregables/presentacion.pdf) - 25 slides
 
 ### Proceso de InvestigaciÃ³n
-- [í³ Research Plan](research-process/research-plan.md)
-- [í´„ User Journey Analysis](research-process/user-journeys.md)
-- [í²¡ Research Synthesis](research-process/research-synthesis.md)
+- [ï¿½ï¿½ï¿½ Research Plan](research-process/research-plan.md)
+- [ï¿½ï¿½ï¿½ User Journey Analysis](research-process/user-journeys.md)
+- [ï¿½ï¿½ï¿½ Research Synthesis](research-process/research-synthesis.md)
 
 ## ï¿½ï¿½ Hallazgos Clave
 
@@ -71,7 +69,7 @@ Este case study documenta el proceso completo de investigaciÃ³n UX para optimiza
 - **55% aumento** en satisfacciÃ³n del usuario
 - **25% reducciÃ³n** en abandonos durante el proceso
 
-## í» ï¸ Herramientas Utilizadas
+## ï¿½ï¿½ï¿½ï¸ Herramientas Utilizadas
 
 ### Research Tools
 - **Dovetail** - AnÃ¡lisis cualitativo y sÃ­ntesis
@@ -88,17 +86,17 @@ Este case study documenta el proceso completo de investigaciÃ³n UX para optimiza
 - **Hotjar** - Heatmaps y recordings
 - **SurveyMonkey** - Encuestas cuantitativas
 
-## í±¨â€í²» Autor
+## ï¿½ï¿½ï¿½â€ï¿½ï¿½ï¿½ Autor
 
-**Tu Nombre** - UX Researcher & Design Strategist
+**Paula CortÃ©s-Monroy** - UX Researcher & Design Strategist
 
-í³§ **Contacto:** [tu@email.com](mailto:tu@email.com)  
-í´— **LinkedIn:** [tu-linkedin-url](https://linkedin.com/in/tu-usuario)  
-í²¼ **Portfolio:** [tu-portfolio-url](https://tu-portfolio.com)  
-í°™ **GitHub:** [tu-github-url](https://github.com/tu-usuario)
+ğŸ“§ **Contacto:** [ps.paulacortesmonroy@gmail.com](mailto:ps.paulacortesmonroy@gmail.com)  
+ğŸ”— **LinkedIn:** [Paula CortÃ©s-Monroy](https://www.linkedin.com/in/paula-cort%C3%A9s-monroy-5b9727251/)  
+ğŸ’¼ **Portfolio:** [Paula CortÃ©s-Monroy Portfolio](https://www.notion.so/Paula-Cort-s-Monroy-UX-Researcher-Portfolio-2af1d3fed444802a9b03c4da9087fa89?source=copy_link)  
+ğŸ™ **GitHub:** [https://github.com/paulacm-c](https://github.com/paulacm-c)
 
 ---
 
-**í³… Fecha del Proyecto:** Enero 2025  
-**í³ UbicaciÃ³n:** Remoto  
-**í¾¯ Estado:** Completado e Implementado
+**ï¿½ï¿½ï¿½ Fecha del Proyecto:** Noviembre 2025  
+**ï¿½ï¿½ï¿½ UbicaciÃ³n:** Remoto  
+**ï¿½ï¿½ï¿½ Estado:** Completado e Implementado
